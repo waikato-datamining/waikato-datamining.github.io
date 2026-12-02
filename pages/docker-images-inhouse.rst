@@ -1,6 +1,6 @@
 .. title: In-house Docker images
 .. slug: docker-images-inhouse
-.. date: 2026-11-11 14:09:00 UTC+13:00
+.. date: 2026-12-03 10:59:00 UTC+13:00
 .. tags: docker
 .. category: software
 .. link: 
@@ -105,6 +105,14 @@
           <li>
             <p>PyTorch/PaddleClas</p>
             <ul>
+              <li>
+                <p><a class="reference external" href="https://github.com/waikato-datamining/paddleclas/blob/master/2026-11-12_cuda13.0">PaddleClas 2026-11-12, PyTorch 2.14.1 and CUDA 13.0</a></p>
+                <p><code class="docutils literal"><span class="pre">harbor.cms.waikato.ac.nz/public/paddle/paddleclas:2026-11-12_cuda13.0</span></code></p>
+              </li>
+              <li>
+                <p><a class="reference external" href="https://github.com/waikato-datamining/paddleclas/blob/master/2026-11-12_cpu">PaddleClas 2026-11-12, PyTorch 2.6.0 and CPU</a></p>
+                <p><code class="docutils literal"><span class="pre">harbor.cms.waikato.ac.nz/public/paddle/paddleclas:2026-11-12_cpu</span></code></p>
+              </li>
               <li>
                 <p><a class="reference external" href="https://github.com/waikato-datamining/paddleclas/blob/master/2.6.0_cuda11.8">PaddleClas 2.6.0, PyTorch 2.5.1 and CUDA 11.8</a></p>
                 <p><code class="docutils literal"><span class="pre">harbor.cms.waikato.ac.nz/public/paddle/paddleclas:2.6.0_cuda11.8</span></code></p>
